@@ -26,7 +26,7 @@ export function id(value) {
   return value;
 }
 export function numbers(value) {
-  if (!Array.isArray(value) || value.length < 1 || value.length > 18 || value.some(n => !Number.isInteger(n) || (n !== 46 && (n < 20 || n > 36))) || new Set(value).size !== value.length) fail(400, 'Notebooks inválidos (20–36 e 46).');
+  if (!Array.isArray(value) || value.length < 1 || value.length > 18 || value.some(n => !Number.isInteger(n) || (n !== 42 && (n < 20 || n > 36))) || new Set(value).size !== value.length) fail(400, 'Notebooks inválidos (20–36 e 42).');
   return [...value].sort((a, b) => a - b);
 }
 export function reservation(input, { historical = false, now = new Date() } = {}) {
